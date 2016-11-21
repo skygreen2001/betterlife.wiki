@@ -50,7 +50,6 @@
 * **Docker**
     Kitematic user guide Overview:https://docs.docker.com/kitematic/userguide/
     Docker 技术入门与实战:https://yeasy.gitbooks.io/docker_practice/content/
-    How to Use Docker on OS X: The Missing Guide:https://www.viget.com/articles/how-to-use-docker-on-os-x-the-missing-guide
 
 ### Book
     * Object-oriented programming with php5 [author:Hasin Hayder]
