@@ -48,8 +48,8 @@
     * ?ezComponents:http://ezcomponents.org/
 
 * **Docker**
-    Kitematic user guide Overview:https://docs.docker.com/kitematic/userguide/
-    Docker 技术入门与实战:https://yeasy.gitbooks.io/docker_practice/content/
+    * Kitematic user guide Overview:https://docs.docker.com/kitematic/userguide/
+    * Docker 技术入门与实战:https://yeasy.gitbooks.io/docker_practice/content/
 
 ### Book
     * Object-oriented programming with php5 [author:Hasin Hayder]
