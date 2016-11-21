@@ -49,6 +49,7 @@
 
 * **Docker**
     * Kitematic user guide Overview:https://docs.docker.com/kitematic/userguide/
+    * Docker实战之Quick Start:https://segmentfault.com/a/1190000003951028
     * Docker 技术入门与实战:https://yeasy.gitbooks.io/docker_practice/content/
 
 ### Book
