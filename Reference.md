@@ -1,4 +1,3 @@
-
 ## 参考资料
 ### 入门级网站：
     * 网站建设教程:http://www.w3school.com.cn/
@@ -65,6 +64,6 @@
 ### 推荐工具
     * 部署：XAMMP(Wamp/Lamp/Mamp) | XAMPP
     * IDE：Atom | Sublime | Brackets
-
+    * Debug: DebugGap | Browsersync[todo]
 ### 在线资源
     * Github Tools: https://github.com/integrations
