@@ -38,8 +38,9 @@
     * 设计图到静态页面: html5+css3+javascript
     * 中间件服务器: Apache
     * 部署工具: Wamp(Windows)｜Mamp(Mac)｜Lamp(Linux)|XAMPP
-    * 开发语言: Php
     * 数据库  : Mysql
+    * 开发语言: Php
+    * IDE    : Atom | Sublime | Brackets | DebugGap[todo]
 
 ## 开发流程：
 
