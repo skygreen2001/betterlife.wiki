@@ -1,4 +1,7 @@
 ## 参考资料
+### 推荐：
+    * Web application frameworks:https://github.com/showcases/web-application-frameworks
+
 ### 入门级网站：
     * 网站建设教程:http://www.w3school.com.cn/
     * 新手开发手册:http://www.tizag.com/
